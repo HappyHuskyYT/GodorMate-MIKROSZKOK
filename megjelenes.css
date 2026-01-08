@@ -1,0 +1,96 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url('hatter.jpg');
+}
+
+main{
+    background-color: #ffffe6;
+    font-family: "Risque" cursive;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+    "header header header"
+    "nav section aside"
+    "footer footer footer";
+}
+
+header{
+    grid-area: header;
+    background-color: #1f7a7a;
+    color: #ffffe6;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 80%;
+    font-size: 400%;
+}
+
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif cursive;
+}
+
+nav{
+    grid-area: nav;
+    overflow: hidden;
+    margin: 5px;
+    padding: 5px;
+}
+
+nav ul{
+    list-style-type: none;
+}
+
+nav li a{
+    text-decoration: none;
+    color: black;
+}
+
+nav ul li a:hover{
+    background-color: #1f7a7a;
+    color: #ffffe6;
+}
+
+aside{
+    grid-area: aside;
+    display: block;
+    text-align: justify;
+    font-size: 85%;
+    margin: 12px;
+    padding: 0px;
+    text-decoration: none;
+}
+
+aside:hover{
+    background-color: #1f7a7a;
+    color: #ffffe6;
+}
+
+section{
+    border-left: 2px dotted #1f7a7a;
+    border-right: 2px dotted #1f7a7a;
+}
+
+section h1, h2{
+
+}
+
+footer{
+    grid-area: footer;
+}
+
+@media only screen and (max-width: 600px) {
+    main{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "header"
+        "nav"
+        "aside"
+        "section"
+        "footer";
+    }
+    
+}
